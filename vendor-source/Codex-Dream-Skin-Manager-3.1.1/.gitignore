@@ -1,0 +1,56 @@
+# Local orchestration and code indexes
+/.catpaw/
+/.codegraph/
+/.codex/
+/.claude/
+/.agents/
+/.dependencies/
+
+# Build and test output
+/build/
+/bin/
+/obj/
+hosts/**/bin/
+hosts/**/obj/
+hosts/**/.build*/
+/TestResults/
+/coverage/
+/artifacts/
+/dist/
+/output/
+/tmp/
+node_modules/
+/macos/runtime/
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE state
+/.vs/
+/.vscode/
+/.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.snk
+*.key
+*.pem
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

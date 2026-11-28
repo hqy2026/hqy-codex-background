@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-12d562f7-c79f-41f5-a4b7-25e80e738d4f",
+  "name": "HQY · 2K 60 帧",
+  "category": "custom",
+  "tags": [],
+  "appearance": "dark",
+  "palette": {
+    "accent": "#B65CFF"
+  },
+  "art": {
+    "positionX": 0,
+    "positionY": 0,
+    "zoom": 1,
+    "positionMode": "locked",
+    "framingEnabled": true,
+    "safeArea": "center",
+    "taskMode": "full",
+    "bubbleOpacity": 0.5,
+    "surfaceOpacity": 0,
+    "shellOpacity": 0.6
+  },
+  "image": "personal-background.mp4",
+  "brandSubtitle": "HQY PERSONAL SPACE",
+  "statusText": "HQY SPACE ONLINE",
+  "tagline": "专注当下，创造自己的世界。"
+}

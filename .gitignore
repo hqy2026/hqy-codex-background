@@ -1,0 +1,14 @@
+/.build-tools/
+/outputs/
+/.verification/
+/.startup-check-*/
+**/node_modules/
+**/build/
+**/bin/
+**/obj/
+**/.env
+**/.env.*
+**/*.log
+**/*.pfx
+**/*.pem
+**/*.key
